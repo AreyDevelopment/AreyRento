@@ -66,7 +66,7 @@ if (isset($_POST['btnSub'])) {
                 $mail->Host = 'smtp.gmail.com';
                 $mail->SMTPAuth = true;
                 $mail->Username = 'arayrento@gmail.com';
-                $mail->Password = 'ntvyszcgffmtmrdn';
+                $mail->Password = '';
                 $mail->SMTPSecure = 'tls';
                 $mail->Port = 587;
 
